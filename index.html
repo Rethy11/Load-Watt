@@ -387,6 +387,13 @@
     gap:14px; flex-wrap:wrap; align-items:center;
   }
   footer.note .export{display:flex; gap:8px;}
+  footer.legal{
+    padding:12px 22px 20px; text-align:center;
+    font-size:10px; color:var(--text-faint); opacity:.7;
+  }
+  footer.legal a{color:var(--text-faint); border:none; text-decoration:none;}
+  footer.legal a:hover, footer.legal a:focus-visible{color:var(--accent); text-decoration:underline;}
+  footer.legal .dot{margin:0 6px; opacity:.6;}
   /* ---------- Phone-width pass ---------- */
   button, .dropzone, .dz-browse{ touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
   @media (max-width: 600px){
@@ -554,6 +561,9 @@
   <footer class="note">
     <div>Indices are directional estimates built from browser-exposed timing APIs (Long Tasks, frame timing, Resource Timing, heap size where supported). Browsers do not expose true wattage — treat these as relative signal, not a calibrated measurement. Metrics marked <span style="color:var(--text-faint)">n/a</span> aren't exposed by this browser.</div>
     <div class="export"><button class="btn small ghost" id="exportBtn">Export report (.json)</button></div>
+  </footer>
+  <footer class="legal">
+    <a href="about.html">About</a><span class="dot">·</span><a href="privacy.html">Privacy</a><span class="dot">·</span><a href="terms.html">Terms</a>
   </footer>
 </div>
 
