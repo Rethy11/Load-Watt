@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Load/Watt</title>
+<meta name="description" content="About Load/Watt, a free personal project for profiling page power and lag.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0f0c;
+    --bg-2: #070a08;
+    --panel: #0f1613;
+    --panel-2: #121a16;
+    --line: #25332c;
+    --text: #cfe0d4;
+    --muted: #84998c;
+    --faint: #4d5f55;
+    --accent: #5dffa0;
+    --font-d: 'Barlow Condensed', sans-serif;
+    --font-m: 'JetBrains Mono', monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(1200px 700px at 10% -10%, #0e1512 0%, transparent 60%), var(--bg-2);
+    color: var(--text);
+    font-family: var(--font-m);
+    display: flex;
+    justify-content: center;
+    padding: 48px 20px 80px;
+  }
+  .page { width: 100%; max-width: 480px; }
+  .back {
+    display: inline-block;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 12.5px;
+    margin-bottom: 24px;
+    letter-spacing: .02em;
+  }
+  .back:hover, .back:focus-visible { color: var(--accent); }
+  h1 {
+    font-family: var(--font-d); font-weight: 700; text-transform: uppercase;
+    letter-spacing: .05em; font-size: 22px; margin: 0 0 4px; color: var(--text);
+  }
+  h1 em { font-style: normal; color: var(--accent); }
+  .updated { color: var(--faint); font-size: 11px; margin-bottom: 22px; letter-spacing: .04em; }
+  .panel {
+    background: linear-gradient(180deg, var(--panel), var(--panel-2));
+    border: 1px solid var(--line); border-radius: 6px;
+    padding: 20px 22px;
+  }
+  h2 {
+    font-family: var(--font-d); font-weight: 600; text-transform: uppercase;
+    letter-spacing: .06em; font-size: 13px; color: var(--accent); margin: 20px 0 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  p { font-size: 13px; color: var(--text); line-height: 1.65; margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { font-size: 13px; color: var(--text); line-height: 1.6; margin-bottom: 5px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(93,255,160,.3); }
+  a:hover, a:focus-visible { border-color: var(--accent); }
+  code { color: var(--accent); font-size: 12px; }
+  footer {
+    margin-top: 32px; text-align: center; font-size: 10.5px; color: var(--faint); opacity: .8;
+  }
+  footer a { color: var(--faint); border: none; }
+  footer a:hover, footer a:focus-visible { color: var(--accent); text-decoration: underline; }
+  footer .dot { margin: 0 6px; opacity: .6; }
+</style>
+</head>
+<body>
+<div class="page">
+  <a class="back" href="index.html">&larr; Back to Load/Watt</a>
+
+  <h1>About</h1>
+  <div class="updated">A personal project</div>
+
+  <div class="panel">
+    <h2>What this is</h2>
+    <p>Load<em>/</em>Watt is a small, free instrument panel I built for myself to spot lag and power-hungry code in a page. Drop in an <code>.html</code> file, or point it at a public GitHub repo, and it profiles main-thread busy time, dropped frames, layout shift, and other timing signals exposed by the browser.</p>
+    <p>It's not a company or a product — just a single page hosted on GitHub Pages, run by one person as a hobby project.</p>
+
+    <h2>How it works</h2>
+    <p>Everything runs in your browser. A dropped file is read and instrumented locally with JavaScript; nothing about it is uploaded anywhere. If you load a public GitHub repo instead, your browser fetches that repo's files directly from GitHub's API and the jsDelivr CDN so the page can render — see the <a href="privacy.html">Privacy Policy</a> for details on that.</p>
+    <p>The "custom process" feature runs JavaScript you type in directly in your own tab, so you can benchmark your own snippets alongside the built-in presets.</p>
+
+    <h2>Contact</h2>
+    <p>Found a bug or have a suggestion? Feel free to open an issue on <a href="https://github.com/rethy11/Load-Watt" target="_blank" rel="noopener">GitHub</a>.</p>
+
+    <h2>More</h2>
+    <p>See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a> for the boring but necessary details.</p>
+  </div>
+
+  <footer>
+    <a href="index.html">Load/Watt</a><span class="dot">·</span><a href="privacy.html">Privacy</a><span class="dot">·</span><a href="terms.html">Terms</a>
+  </footer>
+</div>
+</body>
+</html>
